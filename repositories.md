@@ -2,7 +2,7 @@
 layout: page
 permalink: /Repositories/
 title: Repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+description: Open-source implementations from my work on second-order and variance-reduced optimization methods.
 nav: true
 nav_order: 4
 ---
