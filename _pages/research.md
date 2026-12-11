@@ -195,4 +195,5 @@ I would rather be trusted than impressive, so a note on method.
 
 **ICCOPT 2019** (Berlin) · **ICIAM 2023** (Waseda, Tokyo) · **IBISML 2022** ·
 **OIST AI & Brain Science Symposium 2022** (Okinawa) · **JSIAM 2024** (Niigata) ·
-**Invited talk, IIT Mandi 2025**. Full list on the [Talks](/talks/) page.
+**Invited talk, IIT Mandi 2025** · **49th Symposium on Chemoinformatics 2026** (Nara).
+Full list on the [Talks](/talks/) page.
