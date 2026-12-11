@@ -59,7 +59,8 @@ _IEEE International Joint Conference on Neural Networks (IJCNN), IEEE World Cong
 
 **Cost-to-Go Reranking of Reaction Candidates in Double-Ended Synthesis Planning**  
 _49th Symposium on Chemoinformatics_  
-Location: Tenpyo Hall, Nara Prefectural Convention Center, Nara, Japan
+Location: Tenpyo Hall, Nara Prefectural Convention Center, Nara, Japan  
+[Announcement](https://mi-6.co.jp/en/news/20261105/)
 
 ---
 
