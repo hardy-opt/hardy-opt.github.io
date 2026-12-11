@@ -55,6 +55,14 @@ _IEEE International Joint Conference on Neural Networks (IJCNN), IEEE World Cong
 
 ---
 
+## November 2026
+
+**Cost-to-Go Reranking of Reaction Candidates in Double-Ended Synthesis Planning**  
+_49th Symposium on Chemoinformatics_  
+Location: Tenpyo Hall, Nara Prefectural Convention Center, Nara, Japan
+
+---
+
 ## February 2024
 
 **Reducing Variance of Stochastic Gradient using Barzilai-Borwein method as second-order information**  
